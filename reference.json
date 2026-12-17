@@ -1,0 +1,13 @@
+{
+  "ambiguous": 7,
+  "disjoint": 2,
+  "in_out": 4,
+  "not_stated": 4,
+  "overlap": 2,
+  "overlap_and_in_out": 2,
+  "papers": 35,
+  "reference_reported": 24,
+  "trained_reference": 15,
+  "training_data_stated": 13,
+  "unresolved": 11
+}
